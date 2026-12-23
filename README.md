@@ -122,3 +122,5 @@ Knight’s original code uses the [MIT licence](LICENSE). The following bundled 
 - [chess.js 1.4.0](https://github.com/jhlywa/chess.js/tree/v1.4.0) · [BSD-2-Clause](vendor/chess.LICENSE.txt). Its CommonJS build is wrapped in a local namespace for the extension.
 
 Knight is an independent project. Chess.com does not provide the review scores.
+# iceberg-chess-helper
+95fd28553068e9fcc52242832d8d130d19f10c2f
