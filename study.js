@@ -121,7 +121,7 @@
 
     function studyMode(path, finished) {
         if (/^\/(?:[a-z]{2}\/)?(?:analysis|games\/review|game\/analysis|practice)(?:\/|$)/.test(path)) return 'study';
-        if (/^\/(?:[a-z]{2}\/)?(?:play\/computer|game\/computer|computer)(?:\/|$)/.test(path)) return 'bot';
+        if (/^\/(?:[a-z]{2}\/)?(?:play\/computer|game\/computer|computer)(?:\/|$)/.test(path)) return null;
         return finished ? 'study' : null;
     }
 
