@@ -213,7 +213,7 @@ window.chessHelperIntervals = {
     const rnd    = (a, b) => a + Math.random() * (b - a);
 
     function board() {
-        return document.querySelector('wc-chess-board')
+        return document.querySelector('-chess-board')
             || document.querySelector('.board')
             || document.querySelector('chess-board');
     }
@@ -607,7 +607,8 @@ window.chessHelperIntervals = {
     }
 
     function botBoard() {
-        return KnightStudy.studyMode(window.location.pathname, false) === null;
+        const mode = KnightStudy.studyMode(window.location.pathname, false);
+        return mode === 'bot' || mode === null;
     }
 
     async function tick() {
