@@ -10,7 +10,7 @@ Before diving in, the [**User Guide**](docs/USER_GUIDE.md) is the best place to 
 ## 🚀 Ways to Contribute
 
 ### 🐛 Report a bug
-Open an issue on the [Issues](https://github.com/ghostw2dots/iceberg-chess-helper/issues) page and include:
+Open an issue on the [Issues](https://github.com/Herobyss/Iceberg-Chess-Helper/issues) page and include:
 - clear steps to reproduce,
 - what you expected vs. what actually happened,
 - your browser/version, and console logs if you have them.

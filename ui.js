@@ -704,9 +704,9 @@ function panelHTML() {
     </div>
 
     <div id="ch-footer">
-        <a href="https://github.com/ghostw2dots/iceberg-chess-helper" target="_blank" id="ch-github-link">
+        <a href="https://github.com/Herobyss/Iceberg-Chess-Helper" target="_blank" id="ch-github-link">
             <img src="${githubIconUrl}" id="ch-github-icon" />
-            <span>ghostw2dots/iceberg-chess-helper</span>
+            <span>Herobyss/Iceberg-Chess-Helper</span>
         </a>
     </div>
     </div>
