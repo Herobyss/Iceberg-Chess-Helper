@@ -114,3 +114,11 @@ If you encounter an issue, please open a GitHub issue with:
 See the repository's `LICENSE` file for licensing information.
 
 Iceberg is an independent community project and is not affiliated with, endorsed by, or officially associated with Chess.com.
+
+## Tags
+#Chess
+#chess.com
+#cheat
+#Helper
+#ChessHelper
+#ChessCheat
